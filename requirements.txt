@@ -1,0 +1,9 @@
+duckdb
+fastapi
+eltdx>=3.3.7
+akshare>=1.20.74
+uvicorn[standard]
+SQLAlchemy>=2.0
+PyMySQL>=1.1
+cryptography
+python-dotenv

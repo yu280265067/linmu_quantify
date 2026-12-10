@@ -1,0 +1,49 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== 本地数据库与运行日志（含行情缓存，体积大且可重建）=====
+/data/
+/*.csv
+data/*.duckdb
+data/*.duckdb.wal
+data/*.jsonl
+data/tgb_detail_last.html
+data/tgb_pages/
+*.log
+
+# ===== 前端 =====
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ===== IDE / 操作系统 =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 大体积安装包/压缩包（如 dbeaver 安装程序）=====
+*.exe
+*.msi
+*.zip
+*.7z
+
+# ===== 本地密钥/环境变量 =====
+.env
+.env.*
+!.env.example
+.secrets/
+
+# ===== 本地浏览器 profile、临时抓取产物 =====
+.browser/
+.tmp/
+tmp_pip/
+DrissionPage/
