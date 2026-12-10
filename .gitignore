@@ -47,3 +47,6 @@ desktop.ini
 .tmp/
 tmp_pip/
 DrissionPage/
+
+# ===== WorkBuddy 本地工作记录 =====
+.workbuddy/
